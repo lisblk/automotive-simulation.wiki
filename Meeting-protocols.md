@@ -6,12 +6,7 @@ We then went on to brainstorm potential project concepts to develop on in our as
 * Communication between pedestrians and AV's; how can a pedestrian communicate to an AV and how will they show that it has been received?
 * Exploring the interface design of AV's in a parking scenario and how it affects user trust.
 
-Lastly, we made a to-do list: 
--Making a parking scenario (Walter)
--Making Unity work on your pc (everyone)
--writing the definition of our project (Ralph)
--Already think about some ideas for an interface (Everyone)
-(a more updated and accurate version is available on the "Next steps" page
+Lastly, we made a to-do list, of which an updated and more accurate version can be found on the "Next steps" page.
 
 
 ### Meeting 2
