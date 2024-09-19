@@ -17,3 +17,22 @@ We also delved deeper into the ideas that we had come up with at the previous me
 * We want to create something that could provide a possible design solution to a problem, not just a simulation of a known problem (like the trolley problem idéa for example)
 * Some team members have personal experience with the parking scenario, giving us more insight into the situation and emotions experienced during it.
 * The project is easy to comprehend and has a suitable scope given the time frame of this course
+
+### Meeting 3
+-things done outside of meeting:
+Last week the wiki was given more structure and is expanded. We also delved more into the book. one UI design was given more shape in Figma, this can be implemented into unity in the upcoming days. Also a script was made to switch environments when given a trigger inside Unity. We are looking into path following.
+
+-meeting outcomes
+We need a more defined test. We already have parallel parking scenario. 4 paths can be developed. the environment will stay the same. 1 of them will be that the car is driving slow from one side of the road, one of the fast from the same side. The third and fourth will be from the other side. There is a possibility to give the car a response voice using AI. This could be placed next to the simulation. 
+
+For now we have 3 different UI scenario. One without any UI, one with a top view of the car with the path and one with a voice that gives the car more personality. 
+
+Points of actions
+-building environment (Frank) 
+-path following (Ralph)
+-talking car (Ralph)
+-dashboard UI implentation in Unity (Walter)
+-more research put into the wiki (Lisa)
+
+
+
