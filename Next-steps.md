@@ -11,3 +11,4 @@
 **DONE**
 
 - Making Unity work on your pc (everyone)
+- created multiple scenes that transition into eachother based on a trigger
