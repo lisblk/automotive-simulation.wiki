@@ -1,5 +1,5 @@
 * Adding complexity to parking scenario (Walter)
-* Look into research done on our topic (everyone)
+* Summarize relevant research on our topic (Lisa)
 * Add car top-view to the dashboard design
 
 ***
