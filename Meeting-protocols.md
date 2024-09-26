@@ -36,7 +36,7 @@ Points of actions
 
 
 ### Meeting 4
-Ralph was busy with the talking car, making use of chatDID. This will create a ''talking'' car. 
+Ralph was working with the talking car, making use of chatDID. This will create a ''talking'' car. 
 Frank was working on the scenarios, with triggers so a new scenarios could be started, only moving peds and cars should be added.
 Walter finished implementing the dashboard in the car in Unity.
 Lisa was sick and thus could not start the literature research.
@@ -46,5 +46,6 @@ Points of actions
 * Path following
 * Camera should be added on the dashboard (and maybe path of the car when parking)
 * Literature research
-* 
+* Talking car needs a better prompt to ensure better responses
+
 
