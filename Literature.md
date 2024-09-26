@@ -8,7 +8,7 @@ https://www-sciencedirect-com.ludwig.lub.lu.se/science/article/pii/S000368702200
 Study on the relationship between perceived safety and perceived usefulness, more of one leads to less of the other.
 
 
-*On Human Factor Issues in the Parking Assistance System Design
+* On Human Factor Issues in the Parking Assistance System Design
 https://ieeexplore-ieee-org.ludwig.lub.lu.se/stamp/stamp.jsp?tp=&arnumber=881104&tag=1 
 
 "The major drawback of using assistance systems is the
