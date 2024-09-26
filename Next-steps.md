@@ -1,6 +1,6 @@
 * Adding complexity to parking scenario (Walter)
 * Look into research done on our topic (everyone)
-* 
+* Add car top-view to the dashboard design
 
 ***
 
