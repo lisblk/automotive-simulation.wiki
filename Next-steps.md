@@ -1,14 +1,13 @@
-- Making a parking scenario (Walter)
-- Writing the definition of our project (Ralph)
-- Think of ideas for the interface design (Everyone)
-- Look into research done on our topic (everyone)
-- Start protoyping/sketching interface concepts (Lisa & walter)
-
-
+* Adding complexity to parking scenario (Walter)
+* Look into research done on our topic (everyone)
+* 
 
 ***
 
 **DONE**
 
-- Making Unity work on your pc (everyone)
-- created multiple scenes that transition into eachother based on a trigger
+* Making Unity work on your pc (everyone)
+* created multiple scenes that transition into eachother based on a trigger
+* Writing the definition of our project (Lisa)
+* Think of ideas for the interface design (Everyone) Create parking scenario (Walter)
+* Start protoyping/sketching interface concepts (Lisa & walter)
