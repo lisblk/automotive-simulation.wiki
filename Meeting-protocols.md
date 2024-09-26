@@ -41,6 +41,8 @@ Frank was working on the scenarios, with triggers so a new scenarios could be st
 Walter finished implementing the dashboard in the car in Unity.
 Lisa was sick and thus could not start the literature research.
 
+We have 4 scenarios; each side of the road have 2 scenarios. These have slow, normal parking velocities.
+
 
 Points of actions
 * Path following
