@@ -1,7 +1,8 @@
-* Adding complexity to parking scenario (Walter)
+* Adding complexity to parking scenario (Frank)
 * Summarize relevant research on our topic (Lisa)
-* Add car top-view to the dashboard design (Frank)
+* Add car top-view to the dashboard design (Walter, Ralf)
 * Develop prompt for the "talking car" design (Ralf)
+* Add dashboard design to wiki (Walter)
 
 
 ***
