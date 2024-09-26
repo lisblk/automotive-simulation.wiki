@@ -2,7 +2,6 @@
 * Summarize relevant research on our topic in the wiki (Lisa)
 * Add car top-view to the dashboard design (Walter, Ralf)
 * Develop prompt for the "talking car" design (Ralf)
-* Add dashboard design to wiki (Walter)
 * Add talking AI to wiki
 
 
@@ -15,3 +14,4 @@
 * Writing the definition of our project (Lisa)
 * Think of ideas for the interface design (Everyone) Create parking scenario (Walter)
 * Start protoyping/sketching interface concepts (Lisa & walter)
+* Add dashboard design to wiki (Walter)
