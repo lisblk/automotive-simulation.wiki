@@ -20,4 +20,5 @@ task happens." But this is for assisted parking, less of a concern for automated
 
 * The Design and Integration of a Comprehensive Measurement System to Assess Trust in Automated Driving 
 https://ieeexplore-ieee-org.ludwig.lub.lu.se/document/9483758
+
 Types of trust: dispositional, learned, and situational
