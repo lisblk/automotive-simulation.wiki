@@ -1,8 +1,9 @@
-* Adding arrows on the road (Frank) 
+* Adding arrows on the road (Frank & Walter)
+* Adding camera (Frank & Walter) 
 * Summarize relevant research on our topic in the wiki (Lisa)
-* Add car top-view to the dashboard design (Walter, Ralf)
 * Develop prompt for the "talking car" design (Ralf)
 * Add talking AI to wiki (Ralf)
+* Path following (Ralf)
 
 ***
 
