@@ -1,11 +1,12 @@
-### Collection and summary of relevant literature
+Collection and summary of relevant literature
 
 
 
-* The interaction between perceived safety and perceived usefulness in automated parking as a result of safety distance
-https://www-sciencedirect-com.ludwig.lub.lu.se/science/article/pii/S000368702200285X
-
+*** The interaction between perceived safety and perceived usefulness in automated parking as a result of safety distance
 Study on the relationship between perceived safety and perceived usefulness, more of one leads to less of the other.
+* https://www-sciencedirect-com.ludwig.lub.lu.se/science/article/pii/S000368702200285X
+
+
 
 
 * On Human Factor Issues in the Parking Assistance System Design
