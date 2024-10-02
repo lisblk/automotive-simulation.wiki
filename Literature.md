@@ -11,7 +11,7 @@ Study on the relationship between perceived safety and perceived usefulness, mor
 * Acceptance of automated parking can lead to more willingness to use other automated functionalities..?
 * Used visual top-view display showing a marked out zone where the car will move, with clear safety distances from surrounding vehicles and other obstacles
 * "This indicates that perceived safety has a greater impact on perceived usefulness than finishing the manoeuvres in the fastest amount of time"
-* Threshold of safety, when "enough" sense of safety is achieved, other factors start to play a more important role (e.g. efficiency)
+* Some people had a "threshold of safety", when "enough" sense of safety is achieved, and other factors start to play a more important role (e.g. efficiency)
 * https://www-sciencedirect-com.ludwig.lub.lu.se/science/article/pii/S000368702200285X
 
 
