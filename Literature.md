@@ -7,6 +7,7 @@ Study on the relationship between perceived safety and perceived usefulness, mor
 "The results show that maximizing safety distances results in high perceived safety, yet also a diminished perceived usefulness due to reduced efficiency. On the other hand, maximum efficiency leads to a lower perceived safety and thus, a reduced rating of perceived usefulness. Furthermore, in some participants, perceived safety increased gradually, while for others, a threshold effect could be observed."
 * User acceptance is key to adopting new technology
 * Studies show that a majority of users are worried about the safety of automated cars
+* Perceived safety, usefulness, efficiency important factors
 * https://www-sciencedirect-com.ludwig.lub.lu.se/science/article/pii/S000368702200285X
 
 
