@@ -8,6 +8,7 @@ Study on the relationship between perceived safety and perceived usefulness, mor
 * User acceptance is key to adopting new technology
 * Studies show that a majority of users are worried about the safety of automated cars
 * Perceived safety, usefulness, efficiency important factors
+* Acceptance of automated parking can lead to more willingness to use other automated functionalities..?
 * https://www-sciencedirect-com.ludwig.lub.lu.se/science/article/pii/S000368702200285X
 
 
