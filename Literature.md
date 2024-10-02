@@ -37,4 +37,5 @@ Types of trust: dispositional, learned, and situational
 ### The course book
 * "Trust in automation is influenced by the reliability, comprehensibility
 and perceived usefulness of the system."
+* Situational awareness and correct interpretation of the system state goes down when the user is not constantly managing the system.
 
