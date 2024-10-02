@@ -5,6 +5,8 @@ Collection and summary of relevant literature
 ### The interaction between perceived safety and perceived usefulness in automated parking as a result of safety distance
 Study on the relationship between perceived safety and perceived usefulness, more of one leads to less of the other. Important to find a functioning balance, to increase user acceptance of the automated system.
 "The results show that maximizing safety distances results in high perceived safety, yet also a diminished perceived usefulness due to reduced efficiency. On the other hand, maximum efficiency leads to a lower perceived safety and thus, a reduced rating of perceived usefulness. Furthermore, in some participants, perceived safety increased gradually, while for others, a threshold effect could be observed."
+* User acceptance is key to adopting new technology
+* Studies show that a majority of users are worried about the safety of automated cars
 * https://www-sciencedirect-com.ludwig.lub.lu.se/science/article/pii/S000368702200285X
 
 
