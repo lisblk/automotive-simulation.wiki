@@ -9,6 +9,8 @@ Study on the relationship between perceived safety and perceived usefulness, mor
 * Studies show that a majority of users are worried about the safety of automated cars
 * Perceived safety, usefulness, efficiency important factors
 * Acceptance of automated parking can lead to more willingness to use other automated functionalities..?
+* Used visual top-view display showing a marked out zone where the car will move, with clear safety distances from surrounding vehicles and other obstacles
+* "This indicates that perceived safety has a greater impact on perceived usefulness than finishing the manoeuvres in the fastest amount of time"
 * https://www-sciencedirect-com.ludwig.lub.lu.se/science/article/pii/S000368702200285X
 
 
