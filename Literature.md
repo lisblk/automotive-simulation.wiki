@@ -3,7 +3,7 @@ Collection and summary of relevant literature
 
 
 ### The interaction between perceived safety and perceived usefulness in automated parking as a result of safety distance
-Study on the relationship between perceived safety and perceived usefulness, more of one leads to less of the other.
+Study on the relationship between perceived safety and perceived usefulness, more of one leads to less of the other. Important to find a functioning balance, to increase user acceptance of the automated system.
 * https://www-sciencedirect-com.ludwig.lub.lu.se/science/article/pii/S000368702200285X
 
 
