@@ -50,4 +50,7 @@ Points of actions
 * Literature research
 * Talking car needs a better prompt to ensure better responses
 
+### Meeting 5
+Lisa has been working on research, collecting articles and key points that could be interesting to our project theme. Ralph has made progress on the "talking car", developing a prompt for the genAI we are using. Ralph also worked on path following, so the car can currently follow a path but some issues remain regarding backing. Walter added the top view camera to the UI branch. Frank added information prompts for when the user stops the automation or when a parking is successful. During the meeting we discussed our progress, and what needs to be done until next week. We are planning on asking during the next teaching session if our current project scope is living up to the expectations of the course, or if additional complexity should be added. The to-do list can be found on the Next Steps page.
+
 
