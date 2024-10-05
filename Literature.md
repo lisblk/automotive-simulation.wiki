@@ -59,4 +59,13 @@ They found no change in trust with these 4 scenarios.
 
 
 
+### Using voice recognition to measure trust during interactions with automated vehicles
+
+https://www-sciencedirect-com.dianus.libr.tue.nl/science/article/pii/S0003687023002223#sec5 
+
+This study found a way with 90% accuracy to measure the drivers trust with their pitch and tone of voice. This could be used in self driving cars to make the driver more comfortable or more trusting of the AV.
+
+
+
+
 
