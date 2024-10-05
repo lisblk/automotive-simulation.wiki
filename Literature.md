@@ -52,7 +52,7 @@ https://journals-sagepub-com.dianus.libr.tue.nl/doi/epdf/10.1177/154193121360197
 This study compares the driver trust with different sound prompts produced by the car; these 4 scenarios include:
 * No sound
 * Alert sound
-* Irrelevant sound, such as today is a god day to drive.
+* Irrelevant sound, such as today is a good day to drive.
 * Relevant sound, such as driver take over.
 
 They found no change in trust with these 4 scenarios.
