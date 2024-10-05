@@ -45,8 +45,7 @@ be further important factors in establishing trust in automated systems." making
 
 
 
-### “Driver Take Over”: A preliminary exploration of driver trust and
-performance in autonomous vehicles
+### “Driver Take Over”: A preliminary exploration of driver trust and performance in autonomous vehicles
 
 https://journals-sagepub-com.dianus.libr.tue.nl/doi/epdf/10.1177/1541931213601971
 
