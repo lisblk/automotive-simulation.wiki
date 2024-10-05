@@ -67,11 +67,11 @@ This study found a way with 90% accuracy to measure the drivers trust with their
 
 
 
-###
+###Trust and Distrust of Automated Parking in a Tesla Model X
 
+https://journals.sagepub.com/doi/epdf/10.1177/0018720819865412?src=getftr
 
-
-THis study found that ''Using partially automated parking with little knowledge of its workings can lead to high degree of initial dis-trust. Repeated exposure of partially automated features to drivers can greatly increase their use.''
+This study found that ''Using partially automated parking with little knowledge of its workings can lead to high degree of initial dis-trust. Repeated exposure of partially automated features to drivers can greatly increase their use.''
 
 
 
