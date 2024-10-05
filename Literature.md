@@ -67,5 +67,13 @@ This study found a way with 90% accuracy to measure the drivers trust with their
 
 
 
+###
+
+
+
+THis study found that ''Using partially automated parking with little knowledge of its workings can lead to high degree of initial dis-trust. Repeated exposure of partially automated features to drivers can greatly increase their use.''
+
+
+
 
 
