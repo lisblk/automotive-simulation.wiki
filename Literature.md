@@ -42,3 +42,22 @@ and perceived usefulness of the system."
 the human and the machine, and **anthropomorphic** characteristics of the automation, can
 be further important factors in establishing trust in automated systems." making the system seem more human => more trust?
 
+
+
+
+“Driver Take Over”: A preliminary exploration of driver trust and
+performance in autonomous vehicles
+
+https://journals-sagepub-com.dianus.libr.tue.nl/doi/epdf/10.1177/1541931213601971
+
+This study compares the driver trust with different sound prompts produced by the car; these 4 scenarios include:
+* No sound
+* Alert sound
+* Irrelevant sound, such as today is a god day to drive.
+* Relevant sound, such as driver take over.
+
+They found no change in trust with these 4 scenarios.
+
+
+
+
