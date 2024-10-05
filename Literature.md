@@ -73,7 +73,10 @@ https://journals.sagepub.com/doi/epdf/10.1177/0018720819865412?src=getftr
 
 This study found that ''Using partially automated parking with little knowledge of its workings can lead to high degree of initial dis-trust. Repeated exposure of partially automated features to drivers can greatly increase their use.''
 
+### Trust and perceived risk: How different manifestations affect the adoption of autonomous vehicles
 
+https://www.sciencedirect.com/science/article/pii/S0965856422002269?pes=vor#s0100
 
+This study found that: '' In our research, we have shown that trust is not one-dimensional, but has different manifestations: trust in the performance of the AV, trust in the manufacturers of the AV, and trust in the institutions responsible for regulating AVs.''
 
 
