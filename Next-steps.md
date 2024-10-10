@@ -1,9 +1,7 @@
-* Adding arrows on the road (Frank & Walter)
-* Adding camera (Frank & Walter) 
-* Summarize relevant research on our topic in the wiki (Lisa)
-* Develop prompt for the "talking car" design (Ralf)
-* Add talking AI to wiki (Ralf)
-* Path following (Ralf)
+* Combining all features
+* Adding moving pedestrians and cars
+
+
 
 ***
 
@@ -15,3 +13,9 @@
 * Think of ideas for the interface design (Everyone) Create parking scenario (Walter)
 * Start protoyping/sketching interface concepts (Lisa & walter)
 * Add dashboard design to wiki (Walter)
+* Add talking AI to wiki (Ralf)
+* Path following (Ralf)
+* Summarize relevant research on our topic in the wiki (Lisa)
+* Develop prompt for the "talking car" design (Ralf)
+* Adding arrows on the road (Frank & Walter)
+* Adding camera (Frank & Walter) 
