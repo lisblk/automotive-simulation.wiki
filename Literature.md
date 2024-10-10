@@ -73,6 +73,12 @@ https://journals.sagepub.com/doi/epdf/10.1177/0018720819865412?src=getftr
 
 This study found that ''Using partially automated parking with little knowledge of its workings can lead to high degree of initial dis-trust. Repeated exposure of partially automated features to drivers can greatly increase their use.''
 
+### Let Tesla Park Your Tesla: Driver Trust in a Semi-Automated Car
+
+https://ieeexplore-ieee-org.ludwig.lub.lu.se/document/8735647
+
+Also measuring trust in an existing automated parking Tesla. Evaluated parking times, driver trust, self-confidence in their own ability to park, and workload. Could be interesting for trust-measurement method.
+
 ### Trust and perceived risk: How different manifestations affect the adoption of autonomous vehicles
 
 https://www.sciencedirect.com/science/article/pii/S0965856422002269?pes=vor#s0100
