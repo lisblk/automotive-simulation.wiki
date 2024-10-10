@@ -4,6 +4,7 @@
 * Adding moving pedestrians and cars (Frank and Ralf)
 * During tuesday's lecture we are going to work on it. (everyone)
 * Adding AI "face" to UI (Lisa)
+* Adding more copies of scenes for each HMI
 
 
 
