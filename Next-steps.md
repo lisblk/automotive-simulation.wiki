@@ -2,6 +2,7 @@
 
 * Combining all features
 * Adding moving pedestrians and cars
+* During tuesday's lecture we are going to work on it.
 
 
 
