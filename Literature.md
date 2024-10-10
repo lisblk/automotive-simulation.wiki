@@ -27,7 +27,11 @@ task happens." But this is for assisted parking, less of a concern for automated
 * https://ieeexplore-ieee-org.ludwig.lub.lu.se/stamp/stamp.jsp?tp=&arnumber=881104&tag=1 
 
 
+### Trust in automated parking systems: A mixed methods evaluation
 
+https://www-sciencedirect-com.ludwig.lub.lu.se/science/article/pii/S1369847823001110 
+
+"The results from both studies revealed that 1) automated parking is error-prone, 2) drivers nonetheless have calibrated trust in the automated parking system, and 3) the benefits of automated parallel parking surpass those of automated perpendicular parking with the current state of the technology."
 
 ### The Design and Integration of a Comprehensive Measurement System to Assess Trust in Automated Driving 
 Types of trust: dispositional, learned, and situational
