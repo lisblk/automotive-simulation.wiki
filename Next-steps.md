@@ -1,8 +1,9 @@
 **To Do**
 
-* Combining all features
-* Adding moving pedestrians and cars
-* During tuesday's lecture we are going to work on it.
+* Combining all features (everyone)
+* Adding moving pedestrians and cars (Frank and Ralf)
+* During tuesday's lecture we are going to work on it. (everyone)
+* Adding AI "face" to UI (Lisa)
 
 
 
