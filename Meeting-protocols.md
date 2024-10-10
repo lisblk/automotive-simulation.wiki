@@ -53,4 +53,9 @@ Points of actions
 ### Meeting 5
 Lisa has been working on research, collecting articles and key points that could be interesting to our project theme. Ralph has made progress on the "talking car", developing a prompt for the genAI we are using. Ralph also worked on path following, so the car can currently follow a path but some issues remain regarding backing. Walter added the top view camera to the UI branch. Frank added information prompts for when the user stops the automation or when a parking is successful. During the meeting we discussed our progress, and what needs to be done until next week. We are planning on asking during the next teaching session if our current project scope is living up to the expectations of the course, or if additional complexity should be added. The to-do list can be found on the Next Steps page.
 
+### Meeting 6
+Lisa and Walter continued with the literature research. They found several good research about trust and autonomous vehicles
+Frank added the line in the world model on the road, to have an indication on where the car is going n the top down camera.
+Ralf worked on making the car drive backwards on the way points. The code should work but has not been tested yet. 
+
 
