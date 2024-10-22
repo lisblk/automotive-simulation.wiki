@@ -58,4 +58,7 @@ Lisa and Walter continued with the literature research. They found several good 
 Frank added the line in the world model on the road, to have an indication on where the car is going n the top down camera.
 Ralf worked on making the car drive backwards on the way points. The code should work but has not been tested yet. 
 
+### Meeting 7
+The whole team worked together to combine the progress that has been made on the separate branches into one, complete simulation. The concepts were talked through and the events and variations in the simulation were specified and documented in the wiki. More complexity and realism was added to the simulation environment. Finally the simulation was tested with all components included. 
+
 
