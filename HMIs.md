@@ -13,4 +13,5 @@ Hi. For a project we need a talking car. There will be a simulation where a pers
 We considered creating a specific UI for the talking car as well, and made the below prototypes for this purpose. However, it proved very difficult to insert an animation into the simulation which would match the speaking of the chatbot. We considered the interface without motion to be arbitrary and therefore we decided against it for this project.
 ![](https://github.com/lisblk/automotive-simulation/blob/main/Dashboard%20sound.png)
 
+![](https://github.com/lisblk/automotive-simulation/blob/main/Dashboard%20face.png)
 
