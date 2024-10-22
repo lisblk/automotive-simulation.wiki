@@ -1,17 +1,19 @@
 **To Do**
 
+
+
+***TO-DO
+
+* Prepare what to say during demo (whole team)
+* Test all scenarios (Whole team)
+
+**DONE**
+
 * Combining all features (everyone)
 * Adding moving pedestrians and cars (Frank and Ralf)
 * During tuesday's lecture we are going to work on it. (everyone)
 * Adding AI "face" to UI (Lisa)
 * Adding more copies of scenes for each HMI
-
-
-
-***
-
-**DONE**
-
 * Making Unity work on your pc (everyone)
 * created multiple scenes that transition into eachother based on a trigger
 * Writing the definition of our project (Lisa)
