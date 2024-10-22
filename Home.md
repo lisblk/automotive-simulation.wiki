@@ -7,14 +7,11 @@ Based on theory of human factors, perception and interaction with automated vehi
 
 In parallel with this the virtual reality environment where the scenario will take place, is going to be developed in unity. It will include surrounding vehicles, both parked and moving, as well as pedestrians to create a higher sense of realism. This will likely increase the users' perceived risk, making the need for and impact of the user interface more noticeable.
 
-When an adequate simulation of the parking scenario has been implemented, tests will be conducted on the system to determine if, where and when the users' trust in the system is lost. The test is split into 6 different scenarios: 
-1. Left parking - without HMI
-2. Right parking - without HMI
-3. Left parking - with HMI, top view
-4. Right parking - with HMI, top view
-5. Left parking - without visual UI, with talkbot
-6. Right parking - without visual UI, with talkbot
-7. Left parking - with top down view and talkbot
+When an adequate simulation of the parking scenario has been implemented, tests will be conducted on the system to determine if, where and when the users' trust in the system is lost. The test is split into 4 different designs, all of which will be used for both left parking and right parking: 
+1. Without any HMI
+2. Smart dashboard showing the top view of the car
+3. Talkbot that users can ask questions to, no vithout visual UI
+4. Combination of top view dashboard and talkbot
 8. Right parking - with top down view and talkbot
 
 Users will be asked to press the space button to stop the simulation when they no longer trust the system. This will allow us to evaluate whether the users are feeling safe with the system. For further analysis, notes can be taken of the behavior and comments made by the user throughout the simulation.
