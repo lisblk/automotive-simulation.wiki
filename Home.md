@@ -17,6 +17,6 @@ When an adequate simulation of the parking scenario has been implemented, tests 
 7. Left parking - with top down view and talkbot
 8. Right parking - with top down view and talkbot
 
-We will track their trust in the system through the SAM??
+Users will be asked to press the space button to stop the simulation when they no longer trust the system. This will allow us to evaluate whether the users are feeling safe with the system. For further analysis, notes can be taken of the behavior and comments made by the user throughout the simulation.
 
 As a final step, data and insights will be analyzed and the scenarios will be compared to each other to draw conclusions on possible design implications.
