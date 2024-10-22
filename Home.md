@@ -12,7 +12,7 @@ When an adequate simulation of the parking scenario has been implemented, tests 
 2. Smart dashboard showing the top view of the car
 3. Talkbot that users can ask questions to, no vithout visual UI
 4. Combination of top view dashboard and talkbot
-8. Right parking - with top down view and talkbot
+
 
 Users will be asked to press the space button to stop the simulation when they no longer trust the system. This will allow us to evaluate whether the users are feeling safe with the system. For further analysis, notes can be taken of the behavior and comments made by the user throughout the simulation.
 
